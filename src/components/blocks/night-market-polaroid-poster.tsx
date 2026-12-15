@@ -90,6 +90,7 @@ function NightMarketPolaroidPoster({
         }}>
         <View style={{ marginBottom: 32 }}>
           <Text
+            allowFontScaling={false}
             style={{
               marginBottom: 8,
               color: TEXT_GOLD,
@@ -101,6 +102,7 @@ function NightMarketPolaroidPoster({
             {kickerLabel}
           </Text>
           <Text
+            allowFontScaling={false}
             style={{
               color: TEXT_PRIMARY,
               fontSize: 100,
@@ -138,6 +140,7 @@ function NightMarketPolaroidPoster({
             alignItems: 'center',
           }}>
           <Text
+            allowFontScaling={false}
             style={{
               color: TEXT_PRIMARY,
               opacity: 0.5,

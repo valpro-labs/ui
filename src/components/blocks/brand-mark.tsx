@@ -19,6 +19,7 @@ function BrandMark({ label, size = 27 }: BrandMarkProps) {
   return (
     <View style={{ flexDirection: 'row', flexWrap: 'nowrap', flexShrink: 0, alignItems: 'center' }}>
       <Text
+        allowFontScaling={false}
         style={{
           flexShrink: 0,
           color: 'rgb(255, 70, 85)',
@@ -31,6 +32,7 @@ function BrandMark({ label, size = 27 }: BrandMarkProps) {
       </Text>
       {remainingLabel ? (
         <Text
+          allowFontScaling={false}
           style={{
             flexShrink: 0,
             color: 'rgb(237, 233, 226)',

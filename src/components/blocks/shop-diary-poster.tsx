@@ -83,6 +83,7 @@ function ShopDiaryPoster({
 
       <View style={{ position: 'absolute', top: 140, left: 60, right: 60, zIndex: 20 }}>
         <Text
+          allowFontScaling={false}
           className="uppercase"
           style={{
             color: CARD_BG,
@@ -95,6 +96,7 @@ function ShopDiaryPoster({
           {issueLabel}
         </Text>
         <Text
+          allowFontScaling={false}
           style={{
             marginTop: 10,
             color: CARD_BG,
@@ -139,6 +141,7 @@ function ShopDiaryPoster({
         }}>
         {playerTag ? (
           <Text
+            allowFontScaling={false}
             style={{
               color: CARD_BG,
               opacity: 0.5,

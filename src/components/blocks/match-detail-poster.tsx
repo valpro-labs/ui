@@ -213,6 +213,7 @@ function ComparisonBar({
 function SectionLabel({ children }: { children: React.ReactNode }) {
   return (
     <Text
+      allowFontScaling={false}
       style={{
         marginBottom: 15,
         color: TEXT_MUTED,
@@ -252,6 +253,7 @@ function SummaryCard({
               borderLeftColor: 'rgba(255, 255, 255, 0.15)',
             }}>
             <Text
+              allowFontScaling={false}
               style={{
                 color: TEXT_PRIMARY,
                 fontSize: 46,
@@ -263,6 +265,7 @@ function SummaryCard({
               {stat.value}
             </Text>
             <Text
+              allowFontScaling={false}
               style={{
                 marginTop: 6,
                 color: TEXT_MUTED,
@@ -305,6 +308,7 @@ function ComparisonCard({
             marginBottom: index === comparisons.length - 1 ? 0 : 9,
           }}>
           <Text
+            allowFontScaling={false}
             style={{
               width: 90,
               color: TEXT_MUTED,
@@ -321,6 +325,7 @@ function ComparisonCard({
               benchmarkPercent={comparison.benchmarkPercent}
             />
             <Text
+              allowFontScaling={false}
               style={{
                 width: 84,
                 color: getDeltaColor(comparison.delta),
@@ -368,6 +373,7 @@ function MomentCard({
           }}
         />
         <Text
+          allowFontScaling={false}
           style={{
             flex: 1,
             color: TEXT_MUTED,
@@ -380,6 +386,7 @@ function MomentCard({
         </Text>
       </View>
       <Text
+        allowFontScaling={false}
         style={{
           marginTop: 14,
           color: TEXT_PRIMARY,
@@ -392,6 +399,7 @@ function MomentCard({
       </Text>
       {moment.description ? (
         <Text
+          allowFontScaling={false}
           style={{
             marginTop: 7,
             color: TEXT_MUTED,
@@ -528,6 +536,7 @@ function MatchDetailPoster({
         <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' }}>
           <View>
             <Text
+              allowFontScaling={false}
               style={{
                 color: accentColor,
                 fontSize: 33,
@@ -538,6 +547,7 @@ function MatchDetailPoster({
               {outcomeLabel}
             </Text>
             <Text
+              allowFontScaling={false}
               style={{
                 marginTop: 14,
                 color: TEXT_MUTED,
@@ -552,6 +562,7 @@ function MatchDetailPoster({
           <View style={{ alignItems: 'flex-end' }}>
             {rankLabel ? (
               <Text
+                allowFontScaling={false}
                 style={{
                   color: rankColor ?? TEXT_PRIMARY,
                   fontSize: 31,
@@ -564,6 +575,7 @@ function MatchDetailPoster({
             ) : null}
             {dateLabel || durationLabel ? (
               <Text
+                allowFontScaling={false}
                 style={{
                   marginTop: 14,
                   color: TEXT_MUTED,
@@ -653,16 +665,21 @@ function MatchDetailPoster({
           />
           <View style={{ flex: 1, marginLeft: 18 }}>
             <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 9 }}>
-              <Text style={{ color: TEXT_PRIMARY, fontSize: 37, lineHeight: 42, fontWeight: '900' }}>
+              <Text
+                allowFontScaling={false}
+                style={{ color: TEXT_PRIMARY, fontSize: 37, lineHeight: 42, fontWeight: '900' }}>
                 {playerTag.split('#')[0]}
               </Text>
               {playerTag.includes('#') ? (
-                <Text style={{ color: TEXT_MUTED, fontSize: 24, lineHeight: 29, fontWeight: '600' }}>
+                <Text
+                  allowFontScaling={false}
+                  style={{ color: TEXT_MUTED, fontSize: 24, lineHeight: 29, fontWeight: '600' }}>
                   #{playerTag.split('#').slice(1).join('#')}
                 </Text>
               ) : null}
             </View>
             <Text
+              allowFontScaling={false}
               style={{
                 marginTop: 6,
                 color: TEXT_MUTED,
@@ -675,6 +692,7 @@ function MatchDetailPoster({
             </Text>
           </View>
           <Text
+            allowFontScaling={false}
             style={{
               color: TEXT_PRIMARY,
               fontSize: 64,
@@ -730,6 +748,7 @@ function MatchDetailPoster({
                       borderColor: withAlpha(insightColor, 0.58),
                     }}>
                     <Text
+                      allowFontScaling={false}
                       style={{
                         color: insightColor,
                         fontSize: 19,

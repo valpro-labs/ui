@@ -63,6 +63,7 @@ function NightMarketPolaroidCard({
             backgroundColor: offer.tierColor,
           }}>
           <Text
+            allowFontScaling={false}
             style={{
               color: 'rgb(28, 24, 38)',
               fontSize: 22,
@@ -82,6 +83,7 @@ function NightMarketPolaroidCard({
           justifyContent: 'space-between',
         }}>
         <Text
+          allowFontScaling={false}
           numberOfLines={1}
           adjustsFontSizeToFit
           minimumFontScale={0.4}
@@ -104,6 +106,7 @@ function NightMarketPolaroidCard({
             gap: 10,
           }}>
           <Text
+            allowFontScaling={false}
             style={{
               color: 'rgb(18, 18, 18)',
               opacity: 0.55,
@@ -117,6 +120,7 @@ function NightMarketPolaroidCard({
           </Text>
           <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
             <Text
+              allowFontScaling={false}
               style={{
                 color: 'rgb(18, 18, 18)',
                 opacity: 0.45,
@@ -128,6 +132,7 @@ function NightMarketPolaroidCard({
               {offer.originalPrice}
             </Text>
             <Text
+              allowFontScaling={false}
               style={{
                 color: offer.tierColor,
                 fontSize: 44,

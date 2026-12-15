@@ -147,6 +147,7 @@ function OfferCard({
           justifyContent: 'space-between',
         }}>
         <Text
+          allowFontScaling={false}
           style={{
             width: 76,
             color: TEXT_PRIMARY,
@@ -161,6 +162,7 @@ function OfferCard({
         </Text>
         <View style={{ flex: 1, marginRight: 8 }}>
           <Text
+            allowFontScaling={false}
             numberOfLines={1}
             adjustsFontSizeToFit
             minimumFontScale={0.4}
@@ -176,6 +178,7 @@ function OfferCard({
           </Text>
         </View>
         <Text
+          allowFontScaling={false}
           style={{
             color: offer.tierColor,
             fontSize: 32,
@@ -237,6 +240,7 @@ function PolaroidOfferCard({
             backgroundColor: offer.tierColor,
           }}>
           <Text
+            allowFontScaling={false}
             style={{
               color: CARD_BACKGROUND,
               fontSize: 18,
@@ -256,6 +260,7 @@ function PolaroidOfferCard({
           justifyContent: 'space-between',
         }}>
         <Text
+          allowFontScaling={false}
           numberOfLines={1}
           adjustsFontSizeToFit
           minimumFontScale={0.4}
@@ -278,6 +283,7 @@ function PolaroidOfferCard({
             gap: 10,
           }}>
           <Text
+            allowFontScaling={false}
             style={{
               color: 'rgb(18, 18, 18)',
               opacity: 0.55,
@@ -291,6 +297,7 @@ function PolaroidOfferCard({
           </Text>
           <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
           <Text
+            allowFontScaling={false}
             style={{
               color: 'rgb(18, 18, 18)',
               opacity: 0.45,
@@ -302,6 +309,7 @@ function PolaroidOfferCard({
             {offer.originalPrice}
           </Text>
           <Text
+            allowFontScaling={false}
             style={{
               color: offer.tierColor,
               fontSize: 30,
@@ -378,6 +386,7 @@ function NightMarketPoster({
         }}>
         <View style={{ marginBottom: 32 }}>
           <Text
+            allowFontScaling={false}
             style={{
               marginBottom: 8,
               color: TEXT_GOLD,
@@ -390,6 +399,7 @@ function NightMarketPoster({
           </Text>
 
           <Text
+            allowFontScaling={false}
             style={{
               color: TEXT_PRIMARY,
               fontSize: 100,
@@ -436,6 +446,7 @@ function NightMarketPoster({
             alignItems: 'center',
           }}>
           <Text
+            allowFontScaling={false}
             style={{
               color: TEXT_PRIMARY,
               opacity: 0.5,

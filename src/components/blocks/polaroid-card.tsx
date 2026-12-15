@@ -68,6 +68,7 @@ function PolaroidCard({ offer, priceSuffix = 'VP' }: PolaroidCardProps) {
       </View>
 
       <Text
+        allowFontScaling={false}
         numberOfLines={2}
         style={{
           marginTop: 14,
@@ -89,6 +90,7 @@ function PolaroidCard({ offer, priceSuffix = 'VP' }: PolaroidCardProps) {
           paddingTop: 6,
         }}>
         <Text
+          allowFontScaling={false}
           style={{
             color: CARD_TEXT,
             opacity: 0.55,
@@ -101,6 +103,7 @@ function PolaroidCard({ offer, priceSuffix = 'VP' }: PolaroidCardProps) {
           #{offer.index}
         </Text>
         <Text
+          allowFontScaling={false}
           style={{
             color: offer.tierColor,
             fontSize: 44,
