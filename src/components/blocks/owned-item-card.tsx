@@ -1,6 +1,6 @@
 import * as React from 'react';
 
-import { View, type ImageStyle, type StyleProp } from 'react-native';
+import { Platform, View, type ImageStyle, type StyleProp } from 'react-native';
 
 import { useCSSVariable } from 'uniwind';
 
@@ -159,8 +159,12 @@ function OwnedItemCard({
   const foregroundRaw = useCSSVariable('--color-foreground');
   const isInsetGlyph = itemVariant === 'title' || itemVariant === 'currency';
   const resolvedFill = fill ?? (itemVariant === 'buddy' ? false : true);
+  const isCountedIOSBuddy =
+    Platform.OS === 'ios' && itemVariant === 'buddy' && remainingCount != null;
   const resolvedIconSize =
     iconSize ?? (itemVariant === 'title' ? '70%' : itemVariant === 'currency' ? '50%' : undefined);
+  const defaultArtworkSize = resolvedFill ? '100%' : isCountedIOSBuddy ? '70%' : '80%';
+  const artworkSize = resolvedIconSize ?? defaultArtworkSize;
   const resolvedTinted = tinted ?? isInsetGlyph;
   const tintColor = resolvedTinted && typeof foregroundRaw === 'string' ? foregroundRaw : undefined;
 
@@ -217,13 +221,7 @@ function OwnedItemCard({
       {iconUrl ? (
         <Image
           source={iconUrl}
-          style={[
-            {
-              width: resolvedIconSize ?? (resolvedFill ? '100%' : '80%'),
-              height: resolvedIconSize ?? (resolvedFill ? '100%' : '80%'),
-            },
-            iconStyle,
-          ]}
+          style={[{ width: artworkSize, height: artworkSize }, iconStyle]}
           contentFit="contain"
           tintColor={tintColor}
         />
@@ -257,7 +255,11 @@ function OwnedItemCard({
       ) : null}
 
       {remainingCount != null ? (
-        <View className="absolute top-1 right-1">
+        <View
+          className={cn(
+            'absolute top-1 right-1',
+            isCountedIOSBuddy && 'top-0 right-0 size-8 items-center justify-center'
+          )}>
           <Text className="text-muted-foreground text-sm font-bold">X{remainingCount}</Text>
         </View>
       ) : null}
