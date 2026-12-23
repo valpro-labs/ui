@@ -5,7 +5,6 @@ import { View } from 'react-native';
 import { PolaroidCard, type ShopDiaryOffer } from '@/components/blocks/polaroid-card';
 import { BrandMark } from '@/components/blocks/brand-mark';
 import { Text } from '@/components/ui/text';
-import { Defs, RadialGradient, Rect, Stop, Svg } from '@/lib/svg-shim';
 
 type ShopDiaryPosterProps = {
   /** The four (or more/less) offers to lay out in the 2-column grid. */
@@ -26,7 +25,7 @@ type ShopDiaryPosterProps = {
   height?: number;
 };
 
-const BACKGROUND = 'rgb(20, 20, 26)';
+const BACKGROUND = '#181818';
 const CARD_BG = 'rgb(237, 233, 226)';
 
 /**
@@ -45,7 +44,6 @@ function ShopDiaryPoster({
   width = 1080,
   height = 1920,
 }: ShopDiaryPosterProps) {
-  const CIRCLE = 1000;
   const rows: ShopDiaryOffer[][] = [];
 
   for (let i = 0; i < offers.length; i += 2) {
@@ -61,26 +59,6 @@ function ShopDiaryPoster({
         overflow: 'hidden',
         backgroundColor: BACKGROUND,
       }}>
-      <View
-        pointerEvents="none"
-        style={{
-          position: 'absolute',
-          top: 500,
-          left: (width - CIRCLE) / 2,
-          width: CIRCLE,
-          height: CIRCLE,
-        }}>
-        <Svg width="100%" height="100%">
-          <Defs>
-            <RadialGradient id="shopDiaryGlow" cx="0.5" cy="0.5" r="0.5">
-              <Stop offset="0" stopColor="rgb(255,70,85)" stopOpacity="0.133" />
-              <Stop offset="0.65" stopColor="rgb(255,70,85)" stopOpacity="0" />
-            </RadialGradient>
-          </Defs>
-          <Rect x="0" y="0" width="100%" height="100%" fill="url(#shopDiaryGlow)" />
-        </Svg>
-      </View>
-
       <View style={{ position: 'absolute', top: 140, left: 60, right: 60, zIndex: 20 }}>
         <Text
           allowFontScaling={false}
