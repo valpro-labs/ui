@@ -1,6 +1,6 @@
 import * as React from 'react';
 
-import { View } from 'react-native';
+import { Platform, View } from 'react-native';
 
 import Animated, {
   useAnimatedStyle,
@@ -26,7 +26,7 @@ function Skeleton({ className, ...props }: SkeletonProps) {
     () => ({
       opacity: sv.value,
     }),
-    [sv]
+    Platform.OS === 'web' ? [sv] : undefined
   );
 
   return (

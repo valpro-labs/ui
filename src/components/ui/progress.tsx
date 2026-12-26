@@ -59,7 +59,7 @@ function NativeIndicator({ value, className, style }: IndicatorProps) {
         { overshootClamping: true }
       ),
     };
-  }, [value]);
+  });
 
   if (Platform.OS === 'web') {
     return null;
